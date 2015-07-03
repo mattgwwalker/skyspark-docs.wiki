@@ -2,12 +2,12 @@
 
 ## fold
 
-SkySpark documentation:
+### SkySpark documentation:
 
 * [core:fold](http://skyfoundry.com/doc/ext-core/funcs#fold)
 
 
-
+---
 
 
 
@@ -17,9 +17,9 @@ SkySpark documentation:
 
 Max returns the larger of two numbers. This function is intended to be used with the [fold function](core#fold).
 
-val must be a number or null. acc must be a number. val and acc are compared and max returns the larger of the two numbers, or it returns acc if val is null.
+`val` must be a number or null. `acc` must be a number. `val` and `acc` are compared and max returns the larger of the two numbers, or it returns `acc` if `val` is null.
 
-Special cases exist if the first argument is either foldStart() or foldEnd(). For foldStart(), negative infinity is returned irrespective of the value passed as acc. For foldEnd(), the value of acc is returned.
+Special cases exist if the first argument is either `foldStart()` or `foldEnd()`. For `foldStart()`, negative infinity is returned irrespective of the value passed as `acc`. For `foldEnd()`, the value of `acc` is returned.
 
 ### Examples:
 
