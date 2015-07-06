@@ -1,5 +1,23 @@
 # Documentation for the **core** Library
 
+## template
+
+`function signature`
+
+This is a template for the content to include when documenting functions.
+
+### Examples
+
+Always include examples of a function's use.
+
+### See also
+
+* Link directly to SkySpark's documentation.
+
+---
+
+
+
 ## fold
 
 ### SkySpark documentation:
