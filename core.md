@@ -32,10 +32,21 @@ The time complexity is O(n) where n is the length of the list (due to the fact t
     [1,2,3].add(4)    // returns [1,2,3,4]
     [1,2,3].add(null) // throws exception (Coerce to non-null) in version 2.1.10
 
+    // Returns an array of size n, with each element initialised to the value v
+    // This is the recommended approach for creation of such lists, but the function
+    // takes quadratic time: O(n^2).
+    initialise: (n, v) => do
+      arr: []
+      n.times x => arr = arr.add(v)
+      arr
+    end
+
+    initialise(3, 42) // returns [42, 42, 42]
+
 ### See also
 
 * For strings, see the `concat` function.
-* The SkySpark documentation for [add](http://skyfoundry.com/doc/ext-core/funcs#add).
+* The SkySpark documentation for [core:add](http://skyfoundry.com/doc/ext-core/funcs#add).
 
 
 ---
