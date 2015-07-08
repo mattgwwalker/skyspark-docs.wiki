@@ -17,6 +17,29 @@ Always include examples of a function's use.
 ---
 
 
+## add
+
+`add(list, item)`
+
+Returns a duplicate of `list` with `item` appended.
+
+Version 2.1.10 has a bug that means null may not be appended to the list.  This is due to be fixed in the next release.
+
+The time complexity is O(n) where n is the length of the list (due to the fact that a duplicate list is returned).
+
+### Examples
+
+    [1,2,3].add(4)    // returns [1,2,3,4]
+    [1,2,3].add(null) // throws exception (Coerce to non-null) in version 2.1.10
+
+### See also
+
+For strings, see the `concat` function.
+
+* Link directly to SkySpark's documentation.
+
+---
+
 
 ## fold
 
