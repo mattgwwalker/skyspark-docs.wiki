@@ -34,9 +34,9 @@ The time complexity is O(n) where n is the length of the list (due to the fact t
 
 ### See also
 
-For strings, see the `concat` function.
+* For strings, see the `concat` function.
+* The SkySpark documentation for [add](http://skyfoundry.com/doc/ext-core/funcs#add).
 
-* Link directly to SkySpark's documentation.
 
 ---
 
