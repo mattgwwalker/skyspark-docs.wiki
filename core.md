@@ -57,9 +57,10 @@ The time complexity is O(n) where n is the length of the list (due to the fact t
 
 Used to detect if a column (named `name`) exists in `grid`.  If the grid contains the column, then the column is returned (type `Col`).  The returned value has no known use inside Axon.
 
+
 ### Examples
 
-    grid: [{a:1,b:1}, {a:2}].toGrid
+    grid: [{a:1,b:1}, {a:2}, {a:3}].toGrid
     grid.col("a") // returns a result of type Col
     grid.col("x") // throws an exception
 
@@ -70,6 +71,8 @@ Used to detect if a column (named `name`) exists in `grid`.  If the grid contain
 
 ### See also
 
+* to convert a column-in-a-grid into a list, consider `toRecList`.  For example, `grid.toRecList.map( r => r["a"] )`
+* to obtain a new grid with a subset of a grid's columns, consider `keepCols`.
 * [SkySpark's documentation of the function 'col'](http://skyfoundry.com/doc/ext-core/funcs#col)
 * [SkySpark's documentation of the type 'Col'](http://www.skyfoundry.com/doc/haystack/Col)
 
@@ -86,6 +89,14 @@ Used to detect if a column (named `name`) exists in `grid`.  If the grid contain
 
 ---
 
+## keepCols
+
+### SkySpark documentation:
+
+* [core:keepCols](http://skyfoundry.com/doc/ext-core/funcs#keepCols)
+
+
+---
 
 
 ## max
@@ -108,3 +119,4 @@ Special cases exist if the first argument is either `foldStart()` or `foldEnd()`
 ### SkySpark documentation:
 
 * [core:min](http://skyfoundry.com/doc/ext-core/funcs#max)
+
