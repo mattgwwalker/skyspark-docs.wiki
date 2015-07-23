@@ -51,6 +51,31 @@ The time complexity is O(n) where n is the length of the list (due to the fact t
 
 ---
 
+## col
+
+`col(grid, name, checked:true)`
+
+Used to detect if a column (named `name`) exists in `grid`.  If the grid contains the column, then the column is returned (type `Col`).  The returned value has no known use inside Axon.
+
+### Examples
+
+    grid: [{a:1,b:1}, {a:2}].toGrid
+    grid.col("a") // returns a result of type Col
+    grid.col("x") // throws an exception
+
+    // test to check that if column does not exist
+    if (grid.col("x", false)==null) do
+      logMessage("col", "Column 'x' does not exist")
+    end
+
+### See also
+
+* [SkySpark's documentation of the function 'col'](http://skyfoundry.com/doc/ext-core/funcs#col)
+* [SkySpark's documentation of the type 'Col'](http://www.skyfoundry.com/doc/haystack/Col)
+
+
+---
+
 
 ## fold
 
