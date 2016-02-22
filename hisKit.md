@@ -27,9 +27,9 @@ The input grids must have two columns:
   * `ts`, giving the timestamp, and
   * a second column, named anything, that gives the duration of the window.
 
-Two grid-level meta-data tags are required, `hisStart` and `hisEnd`.
+Two grid-level meta-data tags are required, `hisStart` and `hisEnd`.  Failing to include these tags will result in a null-pointer exception (2.1.12).
 
-Bug warning 2.1.12: The resulting grid has meta-data taken from the original grids.  The hisStart and hisEnd values of the resulting grid are not always correct.
+Bug warning 2.1.12: The resulting grid has meta-data taken from the original grids.  The hisStart and hisEnd values of the resulting grid are not always correctly calculated.
 
 ### Example
     // Form two grids; these would normally be obtained using hisRead().
