@@ -31,7 +31,7 @@ Two grid-level meta-data tags are required, `hisStart` and `hisEnd`.
 
 Bug warning 2.1.12: The resulting grid has meta-data taken from the original grids.  The hisStart and hisEnd values of the resulting grid are not always correct.
 
-### Examples
+### Example
     // Form two grids; these would normally be obtained using hisRead().
     a: {ts:dateTime(2016-01-01, 12:00), v0:3h}
        .toGrid
@@ -47,6 +47,6 @@ Bug warning 2.1.12: The resulting grid has meta-data taken from the original gri
 
 ### See also
 
-* The SkySpark documentation for [core:add](http://skyfoundry.com/doc/ext-core/funcs#add).
+* The SkySpark documentation for [hisPeriodIntersection](http://skyfoundry.com/doc/ext-hisKit/funcs#hisPeriodIntersection).
 
 ---
